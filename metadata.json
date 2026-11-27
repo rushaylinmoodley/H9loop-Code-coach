@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Code Coach",
+  "description": "AI agent for H9loop (www.h9loop.com) helping learners set up coding workspaces and write code with persistent memory, lab validation, and progressive hints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
